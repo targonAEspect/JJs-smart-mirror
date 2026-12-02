@@ -1,5 +1,41 @@
 # ![MagicMirror²: The open source modular smart mirror platform.](.github/header.png)
 
+## JJ's Smart Mirror
+
+This repository is a ready-to-configure MagicMirror² starter for local desktop
+preview and Raspberry Pi. It includes the official MagicMirror² core and a
+starter configuration with the clock, calendar, compliments, weather, and
+newsfeed modules. The weather configuration uses sample New York coordinates;
+update them in `config/config.js` for your location.
+
+### Install and run
+
+MagicMirror² currently requires Node.js `>=22.22.2 <23` or `>=24`. Install a
+supported Node.js version and Git before continuing.
+
+```sh
+npm run install-mm
+cp config/config.js.sample config/config.js
+```
+
+On macOS, preview the mirror in an application window:
+
+```sh
+npm run start:local
+```
+
+On a Raspberry Pi, run the desktop application on the attached display:
+
+```sh
+npm start
+```
+
+The default configuration listens only on localhost. No API key is needed for
+the included Open-Meteo weather module. Calendar and news content require an
+internet connection. See the [official installation guide](https://docs.magicmirror.builders/getting-started/installation.html)
+and [configuration documentation](https://docs.magicmirror.builders/configuration/introduction.html)
+for Raspberry Pi setup and further options.
+
 <p style="text-align: center">
   <a href="https://choosealicense.com/licenses/mit">
   <img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License">
